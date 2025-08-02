@@ -1,0 +1,37 @@
+export const API_CONFIG = {
+  BASE_URL: 'https://assessment.ksensetech.com/api',
+  API_KEY: 'ak_36158b1c222e5e1581f8a5a670c31770eac5af6787870f2e',
+  MAX_RETRIES: 3,
+  RETRY_DELAY: 1000,
+  DEFAULT_PAGE_SIZE: 10,
+  MAX_PAGE_SIZE: 20,
+} as const;
+
+export const RISK_THRESHOLDS = {
+  HIGH_RISK_SCORE: 4,
+  FEVER_TEMPERATURE: 99.6,
+  HIGH_FEVER_TEMPERATURE: 101.0,
+  BLOOD_PRESSURE: {
+    STAGE_2_SYSTOLIC: 140,
+    STAGE_2_DIASTOLIC: 90,
+    STAGE_1_SYSTOLIC_MIN: 130,
+    STAGE_1_SYSTOLIC_MAX: 139,
+    STAGE_1_DIASTOLIC_MIN: 80,
+    STAGE_1_DIASTOLIC_MAX: 89,
+    ELEVATED_SYSTOLIC_MIN: 120,
+    ELEVATED_SYSTOLIC_MAX: 129,
+    NORMAL_SYSTOLIC: 120,
+    NORMAL_DIASTOLIC: 80,
+  },
+  AGE: {
+    SENIOR: 65,
+    MIDDLE_AGE: 40,
+  },
+} as const;
+
+export const RISK_LABELS = {
+  CRITICAL: 'Critical',
+  HIGH: 'High',
+  MEDIUM: 'Medium',
+  LOW: 'Low',
+} as const;
